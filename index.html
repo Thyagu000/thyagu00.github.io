@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thyagu | ECE Engineer | BGSIT</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background: linear-gradient(135deg, #0c0c1e 0%, #1a1a3a 50%, #2d1b69 100%);
+            color: white; 
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        .hero { 
+            min-height: 100vh; 
+            display: flex; 
+            flex-direction: column; 
+            justify-content: center; 
+            align-items: center; 
+            text-align: center; 
+            padding: 0 20px;
+        }
+        .download-resume {
+            position: fixed; 
+            top: 30px; 
+            right: 30px; 
+            background: linear-gradient(45deg, #00d4ff, #0099cc); 
+            color: white; 
+            padding: 15px 30px; 
+            border-radius: 50px; 
+            text-decoration: none; 
+            font-weight: bold; 
+            box-shadow: 0 10px 30px rgba(0,212,255,0.4);
+            z-index: 1000;
+            transition: transform 0.3s ease;
+        }
+        .download-resume:hover { transform: scale(1.05); }
+        h1 { font-size: clamp(3rem, 8vw, 6rem); margin-bottom: 10px; }
+        .subtitle { font-size: clamp(1.2rem, 4vw, 2rem); opacity: 0.9; margin-bottom: 20px; }
+        .projects { padding: 100px 20px; max-width: 1200px; margin: 0 auto; }
+        .project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 30px; }
+        .project-card {
+            background: rgba(255,255,255,0.1); 
+            backdrop-filter: blur(15px); 
+            border-radius: 20px; 
+            padding: 30px; 
+            border: 1px solid rgba(255,255,255,0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .project-card:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(0,0,0,0.3); }
+        .skills { padding: 100px 20px; background: rgba(0,0,0,0.3); }
+        .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; text-align: center; }
+        @media (max-width: 768px) { .download-resume { top: 20px; right: 20px; padding: 12px 24px; font-size: 14px; } }
+    </style>
+</head>
+<body>
+    <a href="#" class="download-resume" onclick="alert('Upload your resume.pdf first!')">📄 Download Resume</a>
+
+    <section class="hero">
+        <h1>Thyagu</h1>
+        <h2 class="subtitle">ECE Engineering Student | BGSIT</h2>
+        <p style="font-size: 1.3rem; max-width: 600px; margin: 0 auto; opacity: 0.8;">
+            Campus Placements 2026 | Li-Fi Research | Nimblix ER Implementation | IoT & Optical Communication
+        </p>
+    </section>
+
+    <section class="projects">
+        <h2 style="text-align: center; font-size: 3rem; margin-bottom: 60px;">Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <h3>🍕 FoodDeliveryApplication (Nimblix)</h3>
+                <p>Complete ER implementation: User 1:M Orders, Restaurant 1:M MenuItems & DeliveryPartners</p>
+                <p><strong>Tech:</strong> Flask-SQLAlchemy, MySQL, GitHub</p>
+                <a href="https://github.com/thiyagu00/FoodDeliveryApplication" target="_blank" style="color: #00d4ff; font-weight: bold;">View Code →</a>
+            </div>
+            <div class="project-card">
+                <h3>💡 Li-Fi Research</h3>
+                <p>Optical communication systems, COMSOL/FDTD simulations, Green communication</p>
+                <p><strong>Skills:</strong> Optical Engineering, Simulation Tools</p>
+                <a href="#" style="color: #00d4ff; font-weight: bold;">Research →</a>
+            </div>
+            <div class="project-card">
+                <h3>🌱 Digital Farm IoT</h3>
+                <p>Agricultural IoT with energy harvesting systems</p>
+                <p><strong>Tech:</strong> IoT, Energy Harvesting</p>
+                <a href="#" style="color: #00d4ff; font-weight: bold;">Demo →</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="skills">
+        <h2 style="text-align: center; font-size: 3rem; margin-bottom: 60px;">Skills</h2>
+        <div class="skills-grid">
+            <div><strong>🔗 Networking</strong><br>OSI Model, Topologies</div>
+            <div><strong>💻 Backend</strong><br>Flask, SQLAlchemy</div>
+            <div><strong>🛠 Tools</strong><br>COMSOL, FDTD, VS Code</div>
+            <div><strong>📱 Projects</strong><br>ER Design, IoT, Li-Fi</div>
+        </div>
+    </section>
+</body>
+</html>
